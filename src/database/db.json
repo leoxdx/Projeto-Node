@@ -1,13 +1,1 @@
-{
-    "tickets": [
-        {
-            "id": "7df52f13-a275-4e2b-8950-ceb728eaf40d",
-            "equipament": "Pc gamer",
-            "description": "Pc nao liga",
-            "user_name": "Leonardo Souza",
-            "status": "open",
-            "created_at": "2026-05-07T00:24:14.051Z",
-            "updated_at": "2026-05-07T00:24:14.051Z"
-        }
-    ]
-}
+{"tickets":[]}

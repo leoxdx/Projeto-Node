@@ -1,9 +1,9 @@
 export function update({req, res, database}) {
     const { id } = req.params
-    const { equipment, description } = req.body
+    const { equipament, description } = req.body
 
     database.update("tickets", id, { 
-        equipment, 
+        equipament, 
         description,
         updated_at: new Date(),
     })
